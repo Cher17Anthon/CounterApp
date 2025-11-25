@@ -1,0 +1,47 @@
+body {
+    font-family: "Manrope", sans-serif;
+    font-weight: 700;
+    background: #ffffff;
+}
+.btn_counter {
+    color: #FFF;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 44px;
+    border-radius: 20px;
+    background: #4191FF;
+    padding: 28px 100px;
+    border: none;
+    display: block;
+    margin: 0 auto;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.btn_delete {
+    color: #FFF;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 44px;
+    border-radius: 20px;
+    padding: 28px 110px;
+    border: none;
+    display: block;
+    margin: 0 auto;
+    background: #D45366;
+    margin-top: 36px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.btn_counter:hover,
+.btn_delete:hover {
+    opacity: 0.7;
+}
+
+.counter {
+    color: #000;
+    font-size: 32px;
+    line-height: 44px;
+    text-align: center;
+}
